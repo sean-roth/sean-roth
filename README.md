@@ -1,31 +1,33 @@
-# Sean Roth
+![Sean Roth. Builds AI systems. Shows the work.](banner.png)
 
-AI Implementation Engineer — I build AI systems that solve specific business problems, end-to-end and solo.
+I'm Sean. I build AI systems and show every step.
 
-## What I've Built
+Projects from the Sean Roth AI channel live here. Each one comes with what you
+need to build it yourself.
 
-**SOPs Nobody Reads** — Production-grade compliance training platform. Laravel + SQLite, append-only SHA-256 audit chain, optional Bitcoin anchoring via OpenTimestamps. Designed for local deployment with no SaaS lock-in. Production pipeline built as composable custom Claude skills — from SOP document analysis through script generation, instructional design, and visual production.
+## Start here
 
-**B2B Outbound Agent** — Custom prospecting agent built in Claude Code with MCP tools (Apollo, Firecrawl, filesystem, SQLite). Generated a qualified sales call from cold outbound on its first campaign. Runs in any Claude Code instance.
+**[Lottery Tracker](https://github.com/sean-roth/lottery-tracker)**
 
-**VFX Buddy** — AI video segmentation tool built on Meta's SAM 3. Full product: Stripe payments, video pipeline, mask generation, serverless GPU on RunPod. Shelved after recognizing Adobe would ship a native equivalent free in their suite — validating the technical direction and confirming the decision to wind down.
+A daily job that saves what four state lotteries publish about their scratch
+tickets, then scores every game. It will not help anyone win the lottery. It
+is a small example of a pattern behind most AI agents: gather data over time,
+find trends, report to a person.
 
-**Metacognition Skill** — Custom Claude skill that forces structured reflection across an entire conversation before producing output. Catches model biases and surfaces missed considerations for higher-quality AI reasoning.
-
-**Adaptive Tutoring Architecture** — Domain-agnostic learning loop built as custom Claude skills (assess, practice, introduce, reassess). Working implementations across LSAT prep, Traditional Chinese (Cangjie method), and chess — proving the pattern generalizes across unrelated domains.
-
-**Training Courses** — Three-module LOTO safety course built from a 24-page OSHA procedure in one weekend. Six-module AI onboarding course grounded in cognitive science research on human-AI perception.
-
-## Stack
-
-Claude Code · Custom Claude Skills · MCP · Laravel · Python · SQLite · HTML/CSS · React (some) · SAM 3 · RunPod · Stripe · OpenTimestamps · Git
+The repo has the code, the data and a plain-language glossary. Fork it, turn
+on Actions, and it runs on its own.
 
 ## Background
 
-8,500+ hours teaching English to professionals and students across Asia, Europe, and online. MA in Creative Writing. BA in Communication. IBM AI Developer Professional Certificate.
+8,500+ hours teaching English to working professionals. That is why
+everything here is written in plain language.
 
-The teaching is the foundation for everything else — how people learn, resist, and eventually adopt new systems is most of what makes AI implementation succeed.
+## Earlier work
 
-## Links
+The other repos on this profile are archived. They are finished or closed
+projects, kept for reference.
 
-[seanroth.ai](https://seanroth.ai) · [Resume](https://seanroth.ai/resume) · [sean@seanroth.ai](mailto:sean@seanroth.ai) · [LinkedIn](https://www.linkedin.com/in/seanrothai)
+## Contact
+
+- Site: [seanroth.ai](https://seanroth.ai)
+- Email: [sean@seanroth.ai](mailto:sean@seanroth.ai)
